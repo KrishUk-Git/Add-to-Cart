@@ -3,7 +3,7 @@ import React from 'react';
 const ProductCard = ({ product, onAddToCart }) => {
   return (
     <div className="border rounded-lg shadow-lg overflow-hidden bg-white flex flex-col">
-      <div className="relative pb-[100%]"> {/* Aspect ratio container */}
+      <div className="relative pb-[100%]">
         <img
           src={product.image}
           alt={product.title}

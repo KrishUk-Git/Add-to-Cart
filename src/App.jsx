@@ -10,7 +10,6 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
-  // Fetch products from API on component mount
   useEffect(() => {
     const fetchProducts = async () => {
       try {
